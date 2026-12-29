@@ -1,1 +1,9 @@
-print("Perfect grilled cheese: let 60g cheese (sharp cheddar for bite + mozzarella for the pull, grated if you can) sit out 10 minutes so it melts before the bread burns, paint 1 tbsp softened butter in a thin, edge-to-edge film on the OUTSIDE of two 1.5cm-thick sourdough slices (mayo works too — crispier, tangier, don't tell grandma), sandwich the cheese between the naked sides right to the edges, lay it in a dry skillet preheated on medium-low and listen for a gentle sizzle, toast 3-4 minutes until deep golden and audibly crisp, flip once with one confident spatula slide, press gently to make contact but never squash the crumb or squeeze the cheese out, cover 30 seconds to trap steam and finish the melt, toast the second side 2-3 minutes until cheese oozes at the seams, rest 1 heroic minute on a rack (not a plate, or the bottom steams itself soggy), then cut diagonally — triangles taste 12% better, science — and pull slowly for the stretch.")
+parts = [
+    "Take two thick slices of sourdough and butter the outsides edge to edge with softened salted butter.",
+    "Lay sharp aged cheddar and a little Gruyere between the unbuttered sides, piling the cheese right to the corners.",
+    "Set the sandwich in a cold cast-iron skillet over low-medium heat so the bread crisps slowly while the cheese melts.",
+    "Press gently with a spatula, cook 3-4 minutes until deep golden and crackling, then flip once and cook the second side.",
+    "Rest it one minute on a rack so the crust stays crisp, then slice diagonally to reveal the long, glossy cheese pull.",
+    "Serve immediately with hot tomato soup for dunking, a drizzle of basil oil, and a pinch of flaky salt and cracked black pepper on the crust.",
+]
+print(" ".join(parts))
